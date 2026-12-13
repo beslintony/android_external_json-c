@@ -23,4 +23,5 @@ cc_library_shared {
     ],
     export_include_dirs: ["."],
     vendor: true,
+    recovery_available: true,
 }
